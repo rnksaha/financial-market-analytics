@@ -1,0 +1,53 @@
+{
+    "name": "Google Material Dark Financial",
+    "dataColors": [
+        "#8AB4F8", 
+        "#F28B82", 
+        "#81C995", 
+        "#C58AF9", 
+        "#FDE293", 
+        "#FF8A65", 
+        "#669DF6", 
+        "#E8EAED"
+    ],
+    "background": "#303134",
+    "foreground": "#E8EAED",
+    "tableAccent": "#8AB4F8",
+    "textClasses": {
+        "callout": {
+            "fontSize": 20,
+            "fontFace": "DIN",
+            "color": "#8AB4F8"
+        },
+        "title": {
+            "fontSize": 12,
+            "fontFace": "Segoe UI",
+            "color": "#E8EAED"
+        },
+        "header": {
+            "fontSize": 10,
+            "fontFace": "Segoe UI",
+            "color": "#9AA0A6"
+        },
+        "label": {
+            "fontSize": 10,
+            "fontFace": "Segoe UI",
+            "color": "#9AA0A6"
+        }
+    },
+    "visualStyles": {
+        "page": {
+            "*": {
+                "background": [{"color": {"solid": {"color": "#202124"}}, "transparency": 0}],
+                "outspace": [{"color": {"solid": {"color": "#171717"}}, "transparency": 0}]
+            }
+        },
+        "*": {
+            "*": {
+                "background": [{"show": true, "color": {"solid": {"color": "#303134"}}, "transparency": 0}],
+                "border": [{"show": true, "radius": 8, "color": {"solid": {"color": "#5F6368"}}}],
+                "visualHeader": [{"show": false}]
+            }
+        }
+    }
+}

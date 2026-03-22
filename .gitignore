@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.ps1
+*~
+.DS_Store
+# Ignore large datasets but keep the folders
+input_dataset/*
+!input_dataset/.gitkeep
+output_dataset/*
+!output_dataset/.gitkeep
+
+# Ignore Power BI binary files
+visualization/*.pbix
